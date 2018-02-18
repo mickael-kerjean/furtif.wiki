@@ -1,5 +1,5 @@
 # Privacy Badger
-Doesn't even pass the smell test:
+Doesn't even pass the smell test after visiting https://theverge.com
 
 
 # Ghostery
