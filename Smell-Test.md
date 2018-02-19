@@ -1,0 +1,14 @@
+# Privacy Badger
+Doesn't even pass the smell test after visiting https://theverge.com
+
+# Disconnect
+
+Advertised itself as "named favorite privacy tool by the new york times" but doesn't pass the smell test visiting https://theverge.com
+
+
+# Ghostery
+- Don't take action against site who still are trying to push cookies
+- Can't tailor a configuration that fit for my needs (enable or disable js, css, images, fonts, ....)
+- Not open source
+- Advertise itself as a HTTP header, I hope it's not to ask money to some website once they've become popular ....
+- The do not track header is not formatted correctly: https://www.w3.org/2011/tracking-protection/drafts/tracking-dnt.html#x5-2-dnt-header-field-for-http-requests
