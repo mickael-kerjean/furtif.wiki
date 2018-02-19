@@ -5,6 +5,10 @@ Doesn't even pass the smell test after visiting https://theverge.com
 
 Advertised itself as "named favorite privacy tool by the new york times" but doesn't pass the smell test visiting https://theverge.com
 
+# Duck Duck Go privacy
+
+Special mention for duck duck go who actually block quite a lot of things but made a few tests that made it failed: https://www.gizmodo.com.au/
+
 
 # Ghostery
 - Don't take action against site who still are trying to push cookies
