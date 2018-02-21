@@ -21,6 +21,7 @@ Special mention for duck duck go who actually block quite a lot of things but ma
 # Conclusion
 1. Very few are the one taking actions against unfair tracking services
 2. Not one took actions against browser fingerprinting that can identify you even if your cookies aren't enabled
+4. Not one considered the tracking problem isn't a black and white problem but in nuances of grey. A tracker has no official definition, everyone has is own. Some would say, it's the big companies spying on me, anyone who is sniffing on me, anything that leaves a trace somewhere which I can't avoid but still attempt to minimise
 3. Not one let me adjust what I want to see coming in and out, get actual policies like no XHR called outside the site, ...
 
 Special mention for DuckDuck Go and Ghostery that was actually doing something but:
