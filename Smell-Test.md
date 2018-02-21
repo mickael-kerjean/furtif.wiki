@@ -1,4 +1,4 @@
-In this smell test we try to see how good are the existing track blocker at doing their job, pointing their flows and issues.
+In this smell test we try to see how good are the existing track blocker at doing their job, pointing their flows and issues. Let's verify if the Marketing behind those actually stands in real life scenarios by sniffing what goes in and out
 
 # Extensions on the bench test
 ## Privacy Badger
