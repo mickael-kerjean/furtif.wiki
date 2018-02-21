@@ -21,7 +21,7 @@ Special mention for duck duck go who actually block quite a lot of things but ma
 # Conclusion
 1. Very few are the one taking actions against unfair tracking services
 2. Not one took actions against browser fingerprinting that can identify you even if your cookies aren't enabled
-3. Not one 
+3. Not one let me adjust what I want to see coming in and out, get actual policies like no XHR called outside the site, ...
 
 Special mention for DuckDuck Go and Ghostery that was actually doing something but:
 - I got no ideas of Ghostery works and because it's not open source I can't really make it work
