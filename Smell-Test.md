@@ -1,3 +1,5 @@
+In this smell test we try to see how good are the existing track blocker at doing their job, pointing their flows and issues.
+
 # Privacy Badger
 Doesn't even pass the smell test after visiting https://theverge.com
 
