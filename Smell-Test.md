@@ -5,7 +5,7 @@ Doesn't even pass the smell test after visiting https://theverge.com
 
 # Disconnect
 
-Advertised itself as "named favorite privacy tool by the new york times" but doesn't pass the smell test visiting https://theverge.com
+Advertised itself as "named favorite privacy tool by the new york times" but I wonder on which basis did they actually judge it. No it doesn't pass the very basic smell test visiting https://theverge.com
 
 # Duck Duck Go privacy
 
